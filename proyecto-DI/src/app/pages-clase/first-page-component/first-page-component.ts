@@ -7,4 +7,13 @@ import { Button } from '../../shared-clase/button/button';
   styleUrl: './first-page-component.css',
   templateUrl: './first-page-component.html',
 })
-export class FirstPageComponent {}
+
+export class FirstPageComponent {
+
+
+  onPressed(event: any):void {
+    console.log('Button pressed!');
+  }
+
+
+}

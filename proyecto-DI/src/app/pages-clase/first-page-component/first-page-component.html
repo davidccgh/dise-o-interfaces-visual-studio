@@ -1,4 +1,9 @@
 <div>
     <h1>First Page Component</h1>
-    <app-button></app-button>
+    <app-button
+        text = "Realizar pago"
+        classType = "primary"
+        [disabled] = "false"
+        (pressed) = "onPressed($event)"
+        ></app-button>
 </div>

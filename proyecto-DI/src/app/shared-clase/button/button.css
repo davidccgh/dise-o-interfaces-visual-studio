@@ -7,5 +7,47 @@ button {
     font-size: 16px;
     border-radius: 8px;
     border: 1px solid var(--border);
+    background: var(--background);
+    color: var(--color);
+    cursor: pointer;
 
 }
+
+button:disabled {
+    
+    background: #DBDBDB;
+    color: #7F7F7F;
+    border: 1px solid #DBDBDB;
+    cursor: not-allowed;
+
+}
+
+/* Button Types, definidas como clases de CSS */
+
+.primary{
+    --background: #E2354D;
+    --color: #FFFFFF;
+    --border: #E2354D;
+    --width: 390px;
+}
+
+.primary-mid-width{
+
+}
+
+.secondary-mid-width{
+
+}
+
+.close-session-navbar{
+
+}
+
+.edit-user-profile{
+
+}
+
+.delete-user-profile{
+
+}
+
