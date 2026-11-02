@@ -1,0 +1,11 @@
+button {
+
+    box-sizing: border-box;
+    width: var(--width);
+    padding: 0.6rem 1.2rem;
+    font-family: 'Oxygen', sans-serif;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+
+}
