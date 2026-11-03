@@ -12,4 +12,13 @@
         [disabled] = "false"
         (pressed) = "onPressed($event)"
         ></app-button>
+     <h1>Text input component</h1>
+    <app-text-input
+        [value] = "''"
+        placeholder = "Introduce un valor"
+        classType = "input_default"
+        type = "text"
+        [disabled] = "false"
+        (valueChange) = "onValueChange($event)"
+        ></app-text-input>
 </div>
