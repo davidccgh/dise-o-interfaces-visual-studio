@@ -31,20 +31,39 @@ button:disabled {
     --width: 390px;
 }
 
-.primary-mid-width{
+.secondary{
+    --background: #FFFFFF;
+    --color: #E2354D;
+    --border: #E2354D;
+    --width: 390px;
+}
 
+.primary-mid-width{
+--width: calc(390px / 2);
+--color: #FFFFFF;
+--background: #E2354D;
+--border: #E2354D;
 }
 
 .secondary-mid-width{
-
+--width: calc(390px / 2);
+--color: #E2354D;
+--background: #FFFFFF;
+--border: #E2354D;
 }
 
 .close-session-navbar{
-
+--width: calc(390px / 2);
+--color: #E2354D;
+--background: #FFFFFF;
+--border: #E2354D;
 }
 
 .edit-user-profile{
-
+--width: 135px;
+--color: #E2354D;
+--background: #FFFFFF;
+--border: none;
 }
 
 .delete-user-profile{

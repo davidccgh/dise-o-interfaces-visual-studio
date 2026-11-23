@@ -12,6 +12,7 @@ export class Button {
 
   classType = input<
   'primary' | 
+  'secondary' |
   'primary-mid-width' |
   'secondary-mid-width' |
   'close-session-navbar' |
