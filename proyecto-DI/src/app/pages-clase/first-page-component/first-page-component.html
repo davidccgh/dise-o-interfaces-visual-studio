@@ -5,15 +5,23 @@
         subtitle = "Subtitulo de prueba"
         ></app-header>
 
-    <h1>First Page Component</h1>
+
+        <div>
+
+                <h1>First Page Component</h1>
     <app-button
         text = "Realizar pago"
-        classType = "secondary"
+        classType = "primary"
         [disabled] = "false"
         (pressed) = "onPressed($event)"
         ></app-button>
-        
-     <h1>Text input component</h1>
+    
+        </div>
+
+
+        <div>
+
+                 <h1>Text input component</h1>
     <app-text-input
         [value] = "''"
         placeholder = "Introduce un valor"
@@ -22,4 +30,17 @@
         [disabled] = "false"
         (valueChange) = "onValueChange($event)"
         ></app-text-input>
+
+        </div>
+
+        <div>
+            <h1>Select input component</h1>
+            <app-select-input
+                [options]="countries"
+                [selectedOption]="selectedCountry"
+                classType="select_default"
+                [disabled]="false"
+                (valueChange)="onOptionSelected($event)"
+                ></app-select-input>
+        </div>
 </div>

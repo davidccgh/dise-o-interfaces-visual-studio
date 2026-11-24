@@ -60,13 +60,16 @@ button:disabled {
 }
 
 .edit-user-profile{
---width: 135px;
---color: #E2354D;
---background: #FFFFFF;
+--width: 145px;
+--color: #000000;
+--background: transparent;
 --border: none;
 }
 
 .delete-user-profile{
-
+--width: 145px;
+--color: #E2354D;
+--background: transparent;
+--border: none;
 }
 

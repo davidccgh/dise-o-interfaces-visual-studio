@@ -2,9 +2,10 @@ import { Component } from '@angular/core';
 import { Button } from '../../shared-clase/button/button';
 import { Header } from '../../shared-clase/header/header';
 import { TextInput } from '../../shared-clase/text-input/text-input';
+import { SelectInput } from '../../shared-clase/select-input/select-input';
 
 @Component({
-  imports: [Button, Header, TextInput],
+  imports: [Button, Header, TextInput, SelectInput],
   selector: 'app-first-page-component',
   styleUrl: './first-page-component.css',
   templateUrl: './first-page-component.html',
@@ -12,6 +13,14 @@ import { TextInput } from '../../shared-clase/text-input/text-input';
 
 export class FirstPageComponent {
 
+
+  selectedCountry: string = 'Argentina';
+
+  countries = [
+    { value: 'es', label: 'España' },
+    { value: 'mx', label: 'México' },
+    { value: 'ar', label: 'Argentina' },
+  ];
 
   onPressed(event: any):void {
     console.log('Button pressed!');
@@ -21,4 +30,8 @@ export class FirstPageComponent {
     console.log(text);
   }
 
+  onOptionSelected(optionSelected: string): void {
+    this.selectedCountry = optionSelected;
+    console.log('Valor leido por padre: ', this.selectedCountry);
+  }
 }
