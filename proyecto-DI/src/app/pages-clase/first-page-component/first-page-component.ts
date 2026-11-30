@@ -4,9 +4,10 @@ import { Header } from '../../shared-clase/header/header';
 import { TextInput } from '../../shared-clase/text-input/text-input';
 import { SelectInput } from '../../shared-clase/select-input/select-input';
 import { Searchbar } from '../../shared-clase/searchbar/searchbar';
+import { SidebarNavbar } from '../../shared-clase/sidebar-navbar/sidebar-navbar';
 
 @Component({
-  imports: [Button, Header, TextInput, SelectInput, Searchbar],
+  imports: [Button, Header, TextInput, SelectInput, Searchbar, SidebarNavbar],
   selector: 'app-first-page-component',
   styleUrl: './first-page-component.css',
   templateUrl: './first-page-component.html',
@@ -38,6 +39,10 @@ export class FirstPageComponent {
 
   onSearchChange(searchText: string): void {
     console.log("Search text leido por el padre: ", searchText);
+  }
+
+  onActionClick(): void{
+    console.log("Se captura el click del botón cerrar sesion en el componente padre");
   }
 
 }
