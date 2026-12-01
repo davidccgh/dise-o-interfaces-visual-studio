@@ -1,8 +1,9 @@
 .page-content {
-    margin-left: 168px;
+    padding-left: 168px;
     padding-top: 150px;
     min-height: 100vh;
     box-sizing: border-box;
+    background-color: #ebebeb;
 }
 
 .fixed-header {

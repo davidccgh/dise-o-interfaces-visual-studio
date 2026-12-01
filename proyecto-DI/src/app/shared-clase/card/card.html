@@ -1,0 +1,7 @@
+<div class="card" [style.width]="width()" [style.height]="height()" (click)="onCardClicked($event)">
+    <div class="card-content">
+        <h3 class="title">{{ title() }}</h3>
+        <p class="subtitle">{{ subtitle() }}</p>
+        <p class="more-info">{{ moreInfo() }}</p>
+    </div>
+</div>

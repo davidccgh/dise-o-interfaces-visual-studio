@@ -43,5 +43,30 @@ actionLabel="Cerrar sesión"
         </app-searchbar>
     </div>
 
+    <div>
+        <h1>List Item Component</h1>
+        <app-list-item 
+        width="390px"
+        [showImage] = "true"
+        imageUrl = ""
+        title = "Carlos Moreno"
+        subtitle = "Desarrollador de apps multiplataforma"
+        moreInfo = "Ola gallo"
+        (itemClicked) = "onItemClicked($event)">
+        </app-list-item>
+    </div>
+
+    <div>
+        <h1>Card Component</h1>
+        <app-card 
+        width="390px"
+        title = "Pepe Lorenzo"
+        subtitle = "Card Subtitle"
+        moreInfo = "Card More Info"
+        (cardClicked) = "onCardClicked($event)">
+        </app-card>
+    </div>
+
+    
 </div>
 
